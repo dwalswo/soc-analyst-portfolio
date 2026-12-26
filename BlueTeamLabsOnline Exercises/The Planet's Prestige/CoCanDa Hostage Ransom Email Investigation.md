@@ -47,4 +47,5 @@ An email was received that contained text and a zip file attachment disguised as
 - They sent the email using a fake mailer service called EmKei's Fake Mailer at emkei[.]cz with a spoofed email of billjobs[@]microapple[.]com.
 
 **Recommendations**
-1. Prepare a rescue crew destined for the location given: "The Martian Colony, Beside Interplanetary Spaceport." Proceed with caution, as we do not know if it is a setup.
+1. Do not open any of the files outside of a remote sandbox environment as they may contain malware.
+2. Prepare a rescue crew destined for the location given: "The Martian Colony, Beside Interplanetary Spaceport." Proceed with caution, as we do not know if it is a setup.
