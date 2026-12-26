@@ -23,6 +23,7 @@ An email was received that contained text and a zip file attachment disguised as
 	- Email: negeja3921[@]pashter[.]com
 - Bill Jobs (Sender Alias)
 	- Email: billjobs[@]microapple[.]com
+
 **WHAT**:
 - Received a cryptic email involving a puzzle and hostages describing a ransom payment demand in exchange for the hostages.
 - The potential abductor crew leader's name was retrieved from EXIF data on the GoodJobMajor[.]pdf file. The name retrieved is "Pestero Negeja".
@@ -31,13 +32,17 @@ An email was received that contained text and a zip file attachment disguised as
 - The Reply-To email was negeja3921[@]pashter[.]com
 - The Money[.]xlsx file contained hidden text describing the hostages' location: "The Martian Colony, Beside Interplanetary Spaceport."
 - SPF failed: 93[.]99[.]104[.]210 is not authorized to send mail for microapple[.]com
+
 **WHEN**:
 - Email Sent: 2021-1-26 4:41:18 UTC
 - Email Received: 2026-12-26 18:24:00 UTC
+
 **WHERE**:
 - The suspect says the hostages are at The Martian Colony, Beside Interplanetary Spaceport.
+
 **WHY**:
 - The purpose of the email was to lead on The Major send forces to go to The Martian Colony to find the hostages.
+
 **HOW**:
 - They sent the email using a fake mailer service called EmKei's Fake Mailer at emkei[.]cz with a spoofed email of billjobs[@]microapple[.]com.
 
