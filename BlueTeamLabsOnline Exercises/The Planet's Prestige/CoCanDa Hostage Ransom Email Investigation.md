@@ -41,7 +41,7 @@ An email was received that contained text and a zip file attachment disguised as
 - The suspect says the hostages are at The Martian Colony, Beside Interplanetary Spaceport.
 
 **WHY**:
-- The purpose of the email was to lead on The Major send forces to go to The Martian Colony to find the hostages.
+- The purpose of the email was to lead on The Major to send forces to go to The Martian Colony to find the hostages.
 
 **HOW**:
 - They sent the email using a fake mailer service called EmKei's Fake Mailer at emkei[.]cz with a spoofed email of billjobs[@]microapple[.]com.
