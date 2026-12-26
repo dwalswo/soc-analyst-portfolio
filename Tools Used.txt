@@ -1,0 +1,14 @@
+Tools Used:
+Git
+GitHub
+VS Code
+Powershell
+7-Zip
+HxD
+Notepad++
+CyberChef
+Exiftool
+
+
+References:
+https://www.garykessler.net/library/file_sigs_GCK_latest.html
